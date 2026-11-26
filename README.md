@@ -103,7 +103,7 @@ UV_NO_SYNC=1 MUJOCO_GL=egl uv run python ../scripts/play_local.py \
 
 ```
 data/     webster_real.csv（从公开 npz 截出的 mjlab CSV）、webster.npz（转换产物）
-docs/     规格转录、复现计划、评审记录、实验日志、6 GB 训练手记、代码导读、改机器人/改动作指南
+docs/     使用手册、规格转录、复现计划、评审记录、实验日志、6 GB 训练手记、代码导读、改机器人/改动作指南
 media/    对比图、四格分析图、四个 mp4
 scripts/  本次新增的全部脚本（评测、回放、出图、出片、PPO 基线、看门狗）
 ```
@@ -112,6 +112,7 @@ scripts/  本次新增的全部脚本（评测、回放、出图、出片、PPO 
 
 | 文件 | 内容 |
 |---|---|
+| [docs/USAGE.md](docs/USAGE.md) | **使用手册**：环境准备、文件地图、六条工作流 A–F、脚本速查、以后再用 SuperMimic 的四条路径、故障速查 |
 | [docs/PAPER_SPEC.md](docs/PAPER_SPEC.md) | 论文关键数值与本实现对应（维度、奖励、终止、评测口径） |
 | [docs/REPRODUCTION_PLAN.md](docs/REPRODUCTION_PLAN.md) | 复现路线与本机裁剪方案（为什么用官方代码、6 GB 怎么放下） |
 | [docs/REVIEW_LOG.md](docs/REVIEW_LOG.md) | 决策与踩坑台账（15 条，含证据与修法） |

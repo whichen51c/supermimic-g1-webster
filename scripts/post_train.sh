@@ -7,7 +7,8 @@
 #   4. optionally stitch SuperMimic | PPO side by side -> figs/side_by_side.mp4
 #   5. write docs/curve_report.md
 # It never starts or restarts training; it only waits for it to disappear.
-set -u
+# NOTE: paths below are hard-coded for this machine (WS/RUN/FIG/OUT). Edit the
+#       block after `set -u` if you move the workspace or want another run.
 WS="$HOME/supermimic_ws"
 MJ="$WS/mjlab_research"
 RUN="$(ls -d "$WS"/logs_ppo/g1_tracking/*_ppo8h 2>/dev/null | tail -1)"
