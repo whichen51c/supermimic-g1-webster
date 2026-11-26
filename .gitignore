@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+logs/
+logs_ppo/
+wandb/
+*.pt
+!media/*.json

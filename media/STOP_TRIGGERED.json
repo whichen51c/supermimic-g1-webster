@@ -1,0 +1,12 @@
+{
+  "reason": "deadline",
+  "stopped_at_iteration": 25500,
+  "evaluation": null,
+  "killed_pids": [
+    16677,
+    16684,
+    16687
+  ],
+  "time": "2026-11-26T21:40:08",
+  "deadline": "2026-11-26T21:40:00"
+}
